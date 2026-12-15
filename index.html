@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harits Hafizh - Company Profile</title>
+    
+    <!-- Google Fonts: Encode Sans Expanded -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Encode Sans Expanded"', 'sans-serif'],
+                    },
+                    colors: {
+                        customBg: 'rgb(234, 230, 230)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-customBg text-black font-sans flex flex-col min-h-screen antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-customBg/90 backdrop-blur-sm border-b border-gray-300 px-6 md:px-12 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+        <h1 class="text-xl md:text-2xl font-bold tracking-tight">Harits hafizh</h1>
+        <nav>
+            <ul class="flex flex-wrap justify-center gap-6 md:gap-12 text-sm md:text-base font-medium">
+                <li><a href="#home" class="hover:text-lg hover:underline transition-all duration-200">Home</a></li>
+                <li><a href="#about" class="hover:text-lg hover:underline transition-all duration-200">About</a></li>
+                <li><a href="#services" class="hover:text-lg hover:underline transition-all duration-200">Services</a></li>
+                <li><a href="#contact" class="hover:text-lg hover:underline transition-all duration-200">Contact</a></li>
+                <li><a href="#footer" class="hover:text-lg hover:underline transition-all duration-200">Footer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-5xl mx-auto px-6 py-12 space-y-16">
+        
+        <!-- Hero Section -->
+        <section id="home" class="bg-white/60 p-8 md:p-10 rounded-2xl shadow-sm border border-gray-200 space-y-6">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900">My Company Profile</h2>
+            <p class="text-gray-700 leading-relaxed text-sm md:text-base">
+                Pengembang Perangkat Lunak dengan pengalaman lebih dari 5 tahun dalam merancang, mengembangkan, dan memelihara aplikasi berbasis web berskala besar. Memiliki keahlian mendalam dalam JavaScript, React, dan Node.js. Dalam peran sebelumnya, saya berhasil memimpin tim lintas divisi untuk meluncurkan produk SaaS tepat waktu yang meningkatkan efisiensi operasional klien sebesar 25%. Berorientasi pada pemecahan masalah yang analitis, kolaborasi tim, dan penulisan kode yang bersih serta terukur.
+            </p>
+            <div>
+                <a href="https://www.instagram.com/f1zzhhh._/" target="_blank" rel="noopener noreferrer" 
+                   class="inline-block bg-black text-white text-sm font-medium px-6 py-3 rounded-lg hover:bg-gray-800 transition-colors">
+                    My Instagram
+                </a>
+            </div>
+        </section>
+
+        <!-- Profile, Visi & Misi Section -->
+        <section id="about" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            
+            <!-- Kartu Profil -->
+            <div class="bg-white/60 p-6 rounded-2xl shadow-sm border border-gray-200 flex flex-col items-center text-center space-y-4">
+                <img src="profile.jpeg" alt="Harits Hafizh" class="w-48 h-48 object-cover rounded-full shadow-md border-4 border-white">
+                <div>
+                    <h2 class="text-xl font-bold text-gray-900">Harits Hafizh.H</h2>
+                    <p class="text-sm font-semibold text-gray-600 mt-1">XI RPL 2</p>
+                </div>
+            </div>
+
+            <!-- Visi, Misi & Contact -->
+            <div class="md:col-span-2 space-y-6">
+                
+                <!-- Visi -->
+                <div class="bg-white/60 p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200 space-y-2">
+                    <h3 class="text-lg font-bold text-gray-900">Visi</h3>
+                    <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                        Menjadi software engineer yang kompeten, inovatif, dan adaptif terhadap perkembangan teknologi untuk menciptakan solusi digital yang mempermudah kehidupan masyarakat.
+                    </p>
+                </div>
+
+                <!-- Misi -->
+                <div id="services" class="bg-white/60 p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200 space-y-3">
+                    <h3 class="text-lg font-bold text-gray-900">Misi</h3>
+                    <ul class="list-disc list-inside text-gray-700 text-sm md:text-base space-y-2 leading-relaxed">
+                        <li>Menguasai bahasa pemrograman inti untuk pengembangan web dan mobile (seperti HTML, CSS, JavaScript, PHP, dan Kotlin).</li>
+                        <li>Membentuk portofolio aplikasi yang fungsional dan responsif melalui proyek mandiri maupun kerja tim.</li>
+                        <li>Aktif mengikuti perkembangan teknologi terbaru seperti Artificial Intelligence (AI) dan Cloud Computing.</li>
+                        <li>Mendapatkan sertifikasi kompetensi keahlian di bidang Rekayasa Perangkat Lunak untuk standar industri.</li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div id="contact" class="bg-white/60 p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200 space-y-2">
+                    <h3 class="text-lg font-bold text-gray-900">Contact</h3>
+                    <div class="text-gray-700 text-sm md:text-base space-y-1">
+                        <p><span class="font-semibold">Email:</span> haritshafizh21@gmail.com</p>
+                        <p><span class="font-semibold">Instagram:</span> @f1zzhhh._</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="border-t border-gray-300 py-6 text-center text-xs md:text-sm text-gray-600">
+        <p>© 2026 Harits Hafizh.H - XI RPL 2. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
